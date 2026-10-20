@@ -1,0 +1,62 @@
+Rank-1:
+Evidence-Driven Detection of Compound Linux Security Weaknesses Through Cross-Layer Configuration Analysis
+Research area: Linux security engineering
+
+The research problem
+
+Existing security auditing tools can identify individual weaknesses, but your research would investigate whether combining evidence from multiple configuration sources can better identify dangerous combinations and explain the conditions that make them risky.
+
+The project you would build: A Linux security auditor that collects system configuration, checks security rules, correlates related findings, and produces evidence-backed reports with suggested remediation.
+
+Potential novelty: A formally defined correlation method, an explainable representation of compound weaknesses, and an evaluation showing whether it improves on independent checks.
+
+Novelty assessment: Moderate potential, unverified. Linux auditing and configuration analysis are established fields, so a scanner alone would not be novel. Your contribution must be the specific correlation method and demonstrated improvement.
+
+
+
+
+
+Rank-2:
+Beyond Detection Rates: Measuring Behavioral Fidelity and Observational Bias in SSH Honeypots
+Research area: Cyber deception and empirical security
+
+The research problem
+
+Honeypots record attacker behavior, but the interaction environment can affect what is observed. How much do differences in shell behavior, filesystem simulation, command support, and session continuity change the evidence collected?
+
+The project you would build: A controlled testing framework that runs identical benign test sequences against a real Linux SSH server and one or more honeypot configurations, then compares outputs, state transitions, timing, and recorded events.
+
+Potential novelty: A reproducible benchmark for measuring the fidelity of captured behavior, including how implementation differences bias downstream security conclusions.
+
+Novelty assessment: Moderate potential, unverified. Honeypot fingerprinting is already heavily studied, including in recent work. 
+
+MDPI
++1
+
+
+ The stronger distinction here is measuring the reliability of the evidence collected, not simply trying to make a honeypot harder to detect.
+
+
+
+
+
+
+Rank-3:
+Explainable Detection of Multi-Stage Linux Intrusions Through Rule-Based Event Sequence Correlation
+Research area: Host-based intrusion detection
+
+The research problem
+
+Individual log entries often provide limited context. A failed login, a successful login, a privilege change, and a new service may each look different in isolation. Correlating them into a time-ordered sequence may provide stronger evidence of an intrusion.
+
+The project you would build: A monitoring system using Linux authentication logs, audit events, and service or file-change events. Explicit rules and a state machine would correlate events into explainable alerts.
+
+Potential novelty: A new event-correlation strategy that handles missing events, variable time windows, and benign lookalike sequences, evaluated against simpler rules.
+
+Novelty assessment: Moderate-to-low unless sharply narrowed. Rule-based event correlation has a long history, and recent host-based intrusion research also uses audit-event relationships and attack sequences. 
+
+USENIX
++1
+
+
+ Your contribution must therefore be more specific than combining logs.
